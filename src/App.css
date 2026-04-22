@@ -1,0 +1,225 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.game-container {
+  max-width: 1200px;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 32px;
+  padding: 24px;
+  backdrop-filter: blur(2px);
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.game-header h1 {
+  font-size: 2.5rem;
+  color: #ffd700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  margin: 0 0 8px 0;
+  letter-spacing: 2px;
+}
+
+.deck-info {
+  font-size: 1rem;
+  color: #ccc;
+  background: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+}
+
+.players-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.player-section {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.player-card-area {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+  min-height: 220px;
+}
+
+.player-score {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 16px;
+  padding: 12px;
+  margin-top: 8px;
+}
+
+.score-label {
+  font-size: 14px;
+  color: #aaa;
+  letter-spacing: 1px;
+}
+
+.score-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.game-status {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 24px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.round-result {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 12px;
+}
+
+.round-result.win {
+  color: #4caf50;
+  background: rgba(76, 175, 80, 0.2);
+}
+
+.round-result.loss {
+  color: #f44336;
+  background: rgba(244, 67, 54, 0.2);
+}
+
+.round-result.tie {
+  color: #ff9800;
+  background: rgba(255, 152, 0, 0.2);
+}
+
+.card-values {
+  font-size: 0.9rem;
+  color: #bbb;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 8px;
+}
+
+.game-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.btn-deal {
+  background: linear-gradient(135deg, #ffd700, #ffb300);
+  color: #1a1a2e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-deal:hover:not(:disabled) {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #ffe44d, #ffc107);
+}
+
+.btn-restart {
+  background: linear-gradient(135deg, #4caf50, #388e3c);
+  color: white;
+}
+
+.btn-restart:hover {
+  transform: scale(1.02);
+  background: linear-gradient(135deg, #5cbb60, #43a047);
+}
+
+.btn-new-game {
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+  color: white;
+}
+
+.btn-new-game:hover {
+  transform: scale(1.02);
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.game-over {
+  background: linear-gradient(135deg, #ffd700, #ff8f00);
+  color: #1a1a2e;
+  padding: 16px;
+  border-radius: 16px;
+  margin-top: 16px;
+}
+
+.game-over h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3rem;
+}
+
+.game-over p {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .game-container {
+    padding: 16px;
+  }
+  
+  .playing-card, .card-placeholder {
+    width: 100px;
+    height: 140px;
+  }
+  
+  .card-rank {
+    font-size: 14px;
+  }
+  
+  .center-suit {
+    font-size: 32px;
+  }
+  
+  .btn {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+  }
+  
+  .score-value {
+    font-size: 24px;
+  }
+  
+  .round-result {
+    font-size: 1rem;
+  }
+}
